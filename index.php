@@ -32,7 +32,7 @@ try {
     <title>Quan ly User - De 03</title>
 </head>
 <body>
-    <h2>Danh sach User</h2>
+    <h2>Danh sách User - De 03</h2>
     <?php if ($error !== ''): ?>
         <p style="color:red;">Loi DB: <?= htmlspecialchars($error, ENT_QUOTES, 'UTF-8') ?></p>
     <?php else: ?>
